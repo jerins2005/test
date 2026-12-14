@@ -1,0 +1,8 @@
+{
+  "name": "netlify-react-starter-backend",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24"
+  }
+}
